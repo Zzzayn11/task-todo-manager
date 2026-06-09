@@ -1,0 +1,26 @@
+# PyInstaller 打包产物
+dist/
+build/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 数据库文件（如需保留请删除此行）
+# data/tasks.db
